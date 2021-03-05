@@ -6,13 +6,13 @@ This package is used to reproduce the work in searching [Tidal Tails around Coma
 
 StarGO stands for Stars' Galactic Origin. It is initially built to find halo stars sharing a common origin in the Milky Way. The core of StarGO is Self-Organizing-Map (SOM), and we developed a group identification approach based on the visualization of SOM. StarGO can be applied to general clustering problems. 
 
-## Developers: 
+### Developers: 
 
 Yuan, Zhen (ObAS); Chang, Jiang (PMO); Banerjee, Projjwal (IIT); Han, Jiaxin (SJTU); Kang, Xi (ZJU/PMO); and Smith, Martin. This package is built with the help from Tang, Shih Yun (NAU). 
 
 Contact Zhen Yuan through sala.yuan@gmail.com
 
-## References
+### References
 
 * [The Methodology of StarGO](http://adsabs.harvard.edu/abs/2018ApJ...863...26Y) 
 * Streams
