@@ -1,8 +1,6 @@
 Welcome to the StarGO-OC wiki!
 
-# Table of Contents
-
 ***
 
 * Introduction
-* Installation
+* [Installation](https://github.com/zyuan-astro/StarGO-OC/wiki/Installation)
