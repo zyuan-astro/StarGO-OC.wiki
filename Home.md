@@ -2,5 +2,5 @@ Welcome to the StarGO-OC wiki!
 
 ***
 
-* Introduction
+* [Introduction](https://github.com/zyuan-astro/StarGO-OC/wiki/Introduction)
 * [Prerequisites](https://github.com/zyuan-astro/StarGO-OC/wiki/Prerequisites)
