@@ -1,1 +1,1 @@
-install
+* install [TensorFlow 1.x](https://www.tensorflow.org/install/pip)
