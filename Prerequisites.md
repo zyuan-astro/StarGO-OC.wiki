@@ -1,1 +1,1 @@
-* install [TensorFlow 1.x](https://www.tensorflow.org/install/pip)
+* install [TensorFlow 1.x](https://www.tensorflow.org/install/pip). This package can be run on both CPU and GPU versions. StarGO with TensorFlow 2.x will be available as a Docker package soon. Contact me if needed.
