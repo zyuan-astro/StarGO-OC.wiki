@@ -1,6 +1,6 @@
 ## About this package
 
-This package is used to reproduce the work in searching [Tidal Tails around Coma Berenices](https://ui.adsabs.harvard.edu/abs/2019ApJ...877...12T/abstract). We apply StarGO on the skypatch around ComaBer to identify its members. We look for groups of stars that are clustered in Galactic position and proper motion, so the input space is set to be (x, y, z, pmra, pmdec), utilizing the astrometric data from GaiaDR2. This approach has been widely applied to identify open clusters in the Milky Way.
+This package is used to reproduce the work in searching [Tidal Tails around Coma Berenices](https://ui.adsabs.harvard.edu/abs/2019ApJ...877...12T/abstract). We apply StarGO on the skypatch around ComaBer to identify its members. We look for groups of stars that are clustered in Galactic position and proper motion, so the input space is set to be (x, y, z, pmra, pmdec). This approach has been widely applied to identify open clusters in the Milky Way.
 
 ## StarGO 
 
